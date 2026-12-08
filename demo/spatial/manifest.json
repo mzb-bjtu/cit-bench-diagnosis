@@ -1,0 +1,283 @@
+{
+  "method": "static route matching against C1 transport intervals; no production simulation",
+  "timing_tolerance_s": 1e-05,
+  "totals": {
+    "cases": 1057,
+    "trips": 103983,
+    "mapped": 103983,
+    "unique": 63884,
+    "ambiguous": 40099,
+    "no_clock_match": 0,
+    "fully_mapped_cases": 1057,
+    "wholly_unique_cases": 130
+  },
+  "layouts": {
+    "LAYOUT-F01-7af2365e8d95": {
+      "cases": 42,
+      "trips": 6668,
+      "mapped": 6668,
+      "unique": 3721,
+      "ambiguous": 2947,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 42,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F02-c56f05824ec0": {
+      "cases": 44,
+      "trips": 6498,
+      "mapped": 6498,
+      "unique": 3652,
+      "ambiguous": 2846,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 44,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F03-7e8e255630b9": {
+      "cases": 47,
+      "trips": 6737,
+      "mapped": 6737,
+      "unique": 3789,
+      "ambiguous": 2948,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 47,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F04-c48d38d51f7f": {
+      "cases": 42,
+      "trips": 6970,
+      "mapped": 6970,
+      "unique": 6970,
+      "ambiguous": 0,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 42,
+      "wholly_unique_cases": 42
+    },
+    "LAYOUT-F05-faa0291db784": {
+      "cases": 44,
+      "trips": 6977,
+      "mapped": 6977,
+      "unique": 3994,
+      "ambiguous": 2983,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 44,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F06-baa642675585": {
+      "cases": 43,
+      "trips": 6567,
+      "mapped": 6567,
+      "unique": 3743,
+      "ambiguous": 2824,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 43,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F07-5a1336db5f1a": {
+      "cases": 46,
+      "trips": 6469,
+      "mapped": 6469,
+      "unique": 3376,
+      "ambiguous": 3093,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 46,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F08-7be084922d96": {
+      "cases": 46,
+      "trips": 6997,
+      "mapped": 6997,
+      "unique": 3979,
+      "ambiguous": 3018,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 46,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F01-ce987b3d86f4": {
+      "cases": 43,
+      "trips": 4138,
+      "mapped": 4138,
+      "unique": 2304,
+      "ambiguous": 1834,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 43,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F02-b72d50d253a5": {
+      "cases": 42,
+      "trips": 4003,
+      "mapped": 4003,
+      "unique": 2380,
+      "ambiguous": 1623,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 42,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F03-70bf4bc79d63": {
+      "cases": 45,
+      "trips": 4062,
+      "mapped": 4062,
+      "unique": 2297,
+      "ambiguous": 1765,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 45,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F04-6d0e9ef4feea": {
+      "cases": 46,
+      "trips": 4744,
+      "mapped": 4744,
+      "unique": 4744,
+      "ambiguous": 0,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 46,
+      "wholly_unique_cases": 46
+    },
+    "LAYOUT-F06-a5656e5a51a5": {
+      "cases": 48,
+      "trips": 4569,
+      "mapped": 4569,
+      "unique": 2578,
+      "ambiguous": 1991,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 48,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F07-35d1f19eb4c5": {
+      "cases": 46,
+      "trips": 4016,
+      "mapped": 4016,
+      "unique": 1991,
+      "ambiguous": 2025,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 46,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F08-fc4ea6f17ed5": {
+      "cases": 43,
+      "trips": 4125,
+      "mapped": 4125,
+      "unique": 2297,
+      "ambiguous": 1828,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 43,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F02-1dff80f00c66": {
+      "cases": 43,
+      "trips": 2042,
+      "mapped": 2042,
+      "unique": 1153,
+      "ambiguous": 889,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 43,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F03-3c8a582765bc": {
+      "cases": 46,
+      "trips": 2045,
+      "mapped": 2045,
+      "unique": 1140,
+      "ambiguous": 905,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 46,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F04-8ecaf227ed35": {
+      "cases": 42,
+      "trips": 2084,
+      "mapped": 2084,
+      "unique": 2084,
+      "ambiguous": 0,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 42,
+      "wholly_unique_cases": 42
+    },
+    "LAYOUT-F05-009c713150b6": {
+      "cases": 41,
+      "trips": 1846,
+      "mapped": 1846,
+      "unique": 1029,
+      "ambiguous": 817,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 41,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F06-114ad98ffb55": {
+      "cases": 46,
+      "trips": 2172,
+      "mapped": 2172,
+      "unique": 1089,
+      "ambiguous": 1083,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 46,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F07-678ebeb90732": {
+      "cases": 42,
+      "trips": 1839,
+      "mapped": 1839,
+      "unique": 959,
+      "ambiguous": 880,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 42,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F08-4c8fdb634b1d": {
+      "cases": 42,
+      "trips": 1860,
+      "mapped": 1860,
+      "unique": 1029,
+      "ambiguous": 831,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 42,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F05-95aec5e035d5": {
+      "cases": 46,
+      "trips": 4660,
+      "mapped": 4660,
+      "unique": 2498,
+      "ambiguous": 2162,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 46,
+      "wholly_unique_cases": 0
+    },
+    "LAYOUT-F01-bcfe238dc0c6": {
+      "cases": 42,
+      "trips": 1895,
+      "mapped": 1895,
+      "unique": 1088,
+      "ambiguous": 807,
+      "no_clock_match": 0,
+      "fully_mapped_cases": 42,
+      "wholly_unique_cases": 0
+    }
+  },
+  "sha256": {
+    "LAYOUT-F01-7af2365e8d95": "4d802b538c7398f35bb430412ed018f627c9cad1cce681f457bab3e7e73d9023",
+    "LAYOUT-F02-c56f05824ec0": "f2eb649e21c805fbc8cfd68355036c87cfc4f176ac9fa2597d7cdf32ee902cc1",
+    "LAYOUT-F03-7e8e255630b9": "9479d95790a8aae8ece3c6229ed1d8d6cdc96d0a7a3d7e5fed267141d1a1f96d",
+    "LAYOUT-F04-c48d38d51f7f": "31ab0dd83c29ee63f3ae4dce9a3413c2fe06df81c05c97b5baee4a235b733e03",
+    "LAYOUT-F05-faa0291db784": "54e0d5ef974a4c7196640b26b42cf96dd3fc903ed115b511b69ad38587b4fb1f",
+    "LAYOUT-F06-baa642675585": "e7ef7950c9f12ea4474dfd9829c92558fa2deb1db059d4a7a2a0d7d5f8889501",
+    "LAYOUT-F07-5a1336db5f1a": "c7f68c40a26fc601d1364ba1864d16105b44ba36a5ac89e3f653b2abad190788",
+    "LAYOUT-F08-7be084922d96": "d3b0803303a1465f34bcb2876f1a46ea2cd7638b8faf7b4e2464e374fb7e2366",
+    "LAYOUT-F01-ce987b3d86f4": "cb25fa383f1a664928108a70da5d2105cf63cdef73371d13196840939815bf46",
+    "LAYOUT-F02-b72d50d253a5": "fc3048ae97ce4585dd53ac36d26e84ebd53d8f79156194f50b27063d784ffdb2",
+    "LAYOUT-F03-70bf4bc79d63": "b31d55824db12d2cd7ee050d3ced32721ea2135cb473e550b2c8d272b9a7bee6",
+    "LAYOUT-F04-6d0e9ef4feea": "cb1c9ae3bf96a8bd7db5ffd184f6d1b06f859b0bc97302a66de0220fd28ae43b",
+    "LAYOUT-F06-a5656e5a51a5": "8b861979684bdd20174a14bf4822ac2c7f988b1ba07b05409e7f06aa4884a243",
+    "LAYOUT-F07-35d1f19eb4c5": "ede5b16d1d803104c6ab3ada08f510202a08f10d9dd29d26b3783b2ddf733235",
+    "LAYOUT-F08-fc4ea6f17ed5": "a4dd7d2690b672e85c168e1c39a3ee0f7b8e0bb88a02ed3a5b6246734131979d",
+    "LAYOUT-F02-1dff80f00c66": "608c1058d01a2a2b3fcb9ebe97bbc3b443caa352bad602b5f7a14c4529f357f4",
+    "LAYOUT-F03-3c8a582765bc": "17a21946464771f2d8aa175c908a8d489d37b6a7cfc23ba5fbc730dd0fa2a868",
+    "LAYOUT-F04-8ecaf227ed35": "70c96b458974de2574fbc2df7ab45553a2463928301e5ff58ffd57cd450d3630",
+    "LAYOUT-F05-009c713150b6": "119515d5fb64253cd02ffbdd2d9a625a5da3327cf16fb2bb639ffa4497016877",
+    "LAYOUT-F06-114ad98ffb55": "474935335b0b04d5c4d951aee980e789da9238f862211c9deb460c394da77301",
+    "LAYOUT-F07-678ebeb90732": "b1610e9b804bb62340e83d4fa43485c0171f067613d920ee91288c2a16e11d5e",
+    "LAYOUT-F08-4c8fdb634b1d": "3f496b7befec9e39eda01c0d9554b81a600f1a57545e33b82bc0711f52c9f12c",
+    "LAYOUT-F05-95aec5e035d5": "a6a3f3543333c95c2aaa0a925fb25e510babcd97a58d844bfd1e04b51cdbb8c7",
+    "LAYOUT-F01-bcfe238dc0c6": "ca3b8d9f3464cd2c01c2366baf03ac21bffa52f9a51aa2e6d9e2c2eb4b11e5fc"
+  },
+  "catalog_sha256": "e044751957faa93d94092639a060f16bacc3746acdab4f38b05b5b2e6491f1ff"
+}

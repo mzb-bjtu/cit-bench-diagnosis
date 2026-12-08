@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>CIT-Bench · Workshop Layout and Replay</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="viewer.css">
+  <script src="replay.js" defer></script>
+  <script src="floor.js" defer></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><b aria-hidden="true">CIT</b><div><strong>CIT-Bench · Workshop Replay</strong><small>DIAGNOSIS V1.0.0</small></div></div>
+    <div class="top-actions">
+      <button type="button" id="catalog-button">Case catalog</button>
+      <button type="button" id="open-folder">Open local dataset</button>
+      <input type="file" id="folder-input" webkitdirectory multiple hidden>
+    </div>
+  </header>
+  <main>
+    <section class="sample-header">
+      <div>
+        <p class="eyebrow" id="sample-meta">Baseline observation (C1)</p>
+        <h1 id="sample-title">Workshop replay</h1>
+        <p class="sub" id="sample-summary">Select a case to view the workshop and replay its recorded events.</p>
+      </div>
+      <div class="provenance"><span id="provenance">Archived C1 · Read only</span><a id="download" download hidden>Download case ↗</a></div>
+    </section>
+    <p id="notice" class="notice" role="status">Loading the case catalog…</p>
+    <div class="workspace" id="workspace" hidden>
+      <section class="viewport" aria-label="Workshop map">
+        <div class="map-toolbar">
+          <div class="layers" aria-label="Map layers">
+            <label><input id="geometry" type="checkbox" checked> Equipment and stations</label>
+            <label><input id="labels" type="checkbox" checked> Labels</label>
+            <label><input id="routes" type="checkbox" checked> Active routes</label>
+          </div>
+          <div class="zoom-tools" aria-label="Map zoom">
+            <button id="zoom-out" aria-label="Zoom out" type="button">−</button><output id="zoom-value">100%</output>
+            <button id="zoom-in" aria-label="Zoom in" type="button">+</button><button id="fit" type="button">Fit</button>
+          </div>
+        </div>
+        <div class="map-stage">
+          <svg id="floor" xmlns="http://www.w3.org/2000/svg" aria-label="Workshop floor plan with vehicle movements" role="img"></svg>
+          <div class="legend" aria-label="Playback legend">
+            <span><i class="empty"></i>Empty vehicle</span><span><i class="loaded"></i>Loaded vehicle</span>
+            <span><i class="testing"></i>Test or retest</span><span><i class="waiting"></i>Equipment wait</span>
+            <span><i class="repair"></i>Repair</span><span><i class="candidate"></i>Possible position</span>
+          </div>
+          <div id="scale" class="scale" aria-label="Map scale"></div>
+          <p class="map-help">Scroll to zoom · Drag to pan · Click to inspect</p>
+        </div>
+        <div class="floor-foot">
+          <div class="room-legend"><span><i class="unit"></i>Unit testing</span><span><i class="integration"></i>Integration testing</span><span><i class="buffer"></i>Buffer</span><span><i class="parking"></i>Parking</span><span><i class="equipment"></i>Equipment</span></div>
+          <span id="layout-id"></span>
+        </div>
+      </section>
+      <aside class="inspector" aria-label="Replay and layout details">
+        <div class="tab-row" role="tablist" aria-label="Case details">
+          <button id="tab-live" type="button" role="tab" aria-selected="true" aria-controls="panel-live">Replay</button>
+          <button id="tab-layout" type="button" role="tab" aria-selected="false" aria-controls="panel-layout" tabindex="-1">Layout</button>
+          <button id="tab-ranks" type="button" role="tab" aria-selected="false" aria-controls="panel-ranks" tabindex="-1">Rankings</button>
+        </div>
+        <section id="panel-live" class="side-panel" role="tabpanel" aria-labelledby="tab-live">
+          <div class="side-heading"><h2>Current status</h2><span id="live-time"></span></div>
+          <div class="stats">
+            <div><strong id="delivered">—</strong><small>Delivered</small></div>
+            <div><strong id="transporting">—</strong><small>AGVs in motion</small></div>
+            <div><strong id="working">—</strong><small>Test or retest</small></div>
+            <div><strong id="blocked">—</strong><small>Waiting or in repair</small></div>
+          </div>
+          <section class="detail" id="selection" aria-label="Selected item" hidden></section>
+          <section class="side-section"><h3>Vehicles</h3><ul id="vehicle-list" class="entity-list"></ul></section>
+          <section class="side-section"><h3>Recent events</h3><ul id="event-list" class="event-list"></ul></section>
+        </section>
+        <section id="panel-layout" class="side-panel" role="tabpanel" aria-labelledby="tab-layout" hidden>
+          <h2>Layout details</h2>
+          <dl id="layout-stats" class="layout-stats"></dl>
+          <section class="side-section"><h3>Baseline equipment</h3><div id="inventory"></div></section>
+          <p class="sub" id="map-provenance"></p>
+        </section>
+        <section id="panel-ranks" class="side-panel" role="tabpanel" aria-labelledby="tab-ranks" hidden>
+          <h2>Reference rankings</h2>
+          <p class="sub">Mean confirmed makespan and savings against the baseline, in minutes. R = equipment allocation; T = AGV configuration; F = rework exposure.</p>
+          <div id="ranking"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer id="transport" class="transport" hidden>
+    <div class="transport-label"><small>C1 BASELINE REPLAY</small><strong>Recorded execution</strong></div>
+    <div class="replay-buttons">
+      <button type="button" id="reset" aria-label="Go to start" title="Go to start">↤</button>
+      <button type="button" id="previous-event" aria-label="Previous event" title="Previous event">‹</button>
+      <button type="button" id="play" aria-label="Play" class="primary" title="Play">▶</button>
+      <button type="button" id="next-event" aria-label="Next event" title="Next event">›</button>
+    </div>
+    <div class="timeline">
+      <div><output id="clock" for="scrub">0.0 s</output><span id="duration"></span></div>
+      <input id="scrub" type="range" min="0" max="1" value="0" step="any" aria-label="Playback time">
+    </div>
+    <label class="speed">Speed <select id="speed"><option value="1">1×</option><option value="16">16×</option><option value="64" selected>64×</option><option value="256">256×</option><option value="1024">1024×</option><option value="4096">4096×</option></select></label>
+  </footer>
+  <dialog id="catalog">
+    <div class="dialog-header"><h2>Case catalog</h2><button type="button" id="close-catalog" aria-label="Close case catalog">Close</button></div>
+    <label>Case or layout ID<input type="search" id="query" placeholder="e.g., F04" autocomplete="off"></label>
+    <label>Layout family<select id="family"><option value="">All layout families</option></select></label>
+    <p class="sub" id="catalog-count"></p>
+    <div class="catalog-op"><button type="button" id="prev-page">Previous</button><output id="page-count"></output><button type="button" id="next-page">Next</button></div>
+    <ul id="cases"></ul>
+  </dialog>
+</body>
+</html>

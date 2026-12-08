@@ -1,0 +1,32 @@
+{
+  "reference_version": "cit-e-exact-v1",
+  "verification_protocol_id": "74e99ec6f88ef33c3883",
+  "scopes": [
+    "R",
+    "T",
+    "F",
+    "RT",
+    "RF",
+    "TF",
+    "RTF"
+  ],
+  "makespan_unit": "seconds",
+  "label_summary": "mean of paired confirmation makespans",
+  "observation_seed": 797,
+  "confirmation_seeds": [
+    967,
+    971,
+    977
+  ],
+  "ranking": {
+    "order": "ascending_mean_paired_confirmation_makespan",
+    "tie_tolerance_s": 1e-06,
+    "cutoffs": [
+      7,
+      3,
+      1
+    ],
+    "relevance": "max(0,k+1-reference_rank)",
+    "discount": "1/log2(predicted_rank+1)"
+  }
+}

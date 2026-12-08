@@ -1,0 +1,35 @@
+{
+  "name": "CIT-Bench-Diagnosis-v1.0.0",
+  "edition": "GitHub edition",
+  "schema_version": "cit-bench-diagnosis-release-v1",
+  "observation_schema": "cit-bench-c1-v1",
+  "case_count": 1057,
+  "layout_count": 24,
+  "layout_families": {
+    "1": 127,
+    "2": 129,
+    "3": 138,
+    "4": 130,
+    "5": 131,
+    "6": 137,
+    "7": 134,
+    "8": 131
+  },
+  "splits": {
+    "train": 744,
+    "val": 143,
+    "test": 170
+  },
+  "product_scale": {
+    "high": 354,
+    "medium": 359,
+    "small": 344
+  },
+  "quality_profiles": {
+    "I": 350,
+    "II": 363,
+    "mixed": 344
+  },
+  "source_archive_manifest_sha256": "1072cc9ef4e042284b08bc0cfc1c70d9b2b0dbca183f2933112b564fbd1b1248",
+  "source_relationship": "Original public inputs, event records and final benchmark labels. Internal search annotations are omitted."
+}
